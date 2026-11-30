@@ -40,7 +40,7 @@ The application ID is stored in `.antideploy.json`; account credentials stay out
 ## Links
 
 - [Live site](https://about-me.antideploy.com)
-- [Portfolio](https://dwij-portfolio.antideploy.app)
+- [Portfolio](https://dwij.antideploy.app)
 - [GitHub profile](https://github.com/DwijKansagara)
 
 ## Feedback and contributions
